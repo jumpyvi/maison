@@ -3,7 +3,7 @@ repository     = "opendal:sftp"
 password-file  = "/home/jumpyvi/.local/share/rustic/rustic.key"
 
 [repository.options]
-endpoint              = "ssh://alma-server:22"
+endpoint              = "ssh://almalinux-server:22"
 user                  = "jumpyvi"
 root                  = "/mnt/disks/small/backup/rustic"
 
